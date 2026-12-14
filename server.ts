@@ -62,7 +62,7 @@ function getAiClient(): GoogleGenAI | null {
       headers: {
         'User-Agent': 'aistudio-build',
       },
-      timeout: 45_000,
+      timeout: 90_000,
     },
   });
 }
