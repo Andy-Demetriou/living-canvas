@@ -1,0 +1,6 @@
+{
+  "name": "Living Canvas",
+  "description": "An interactive procedural WebGL2 3D sculpture and material studio guided by natural-language prompts and reference images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
